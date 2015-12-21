@@ -1,4 +1,4 @@
 <?php
 
-$sql_user = "";
-$sql_pass = "";
+$sql_user = "***REMOVED***";
+$sql_pass = "***REMOVED***";
